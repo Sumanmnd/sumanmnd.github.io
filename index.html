@@ -1,13 +1,27 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Academic homepage of Suman Mondal, mathematics researcher.">
+
+    <meta name="description"
+          content="Academic homepage of Suman Mondal, researcher in mathematics at the Institute of Mathematical Sciences, Chennai.">
+
     <title>Suman Mondal | Mathematics</title>
 
     <style>
+
+        :root {
+            --navy: #19354d;
+            --blue: #315d7b;
+            --background: #faf9f6;
+            --text: #2d3740;
+            --muted: #65717a;
+            --border: #dce3e7;
+        }
+
         * {
             box-sizing: border-box;
         }
@@ -18,192 +32,429 @@
 
         body {
             margin: 0;
-            font-family: Georgia, serif;
-            background: #f4f7fb;
-            color: #243247;
+            background: var(--background);
+            color: var(--text);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 17px;
             line-height: 1.8;
+            border-top: 5px solid var(--navy);
         }
 
-        nav {
-            background: #102d50;
-            padding: 16px;
-            text-align: center;
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 0 auto;
         }
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 12px;
-            display: inline-block;
-        }
-
-        nav a:hover {
-            color: #aecfff;
-        }
+        /* Academic profile */
 
         header {
-            background: linear-gradient(120deg, #102d50, #285b88);
-            color: white;
-            text-align: center;
-            padding: 75px 20px;
+            padding: 42px 0 28px;
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .header-details {
+            flex: 1;
+            min-width: 0;
         }
 
         header h1 {
-            font-size: 46px;
+            font-size: 43px;
+            color: var(--navy);
+            font-weight: 500;
+            letter-spacing: -1px;
+            line-height: 1.2;
             margin: 0 0 12px;
         }
 
-        header p {
+        .position {
+            color: var(--blue);
             font-size: 19px;
-            margin: 5px;
+            margin: 4px 0;
         }
 
+        .affiliation {
+            font-size: 17px;
+            margin: 3px 0;
+        }
+
+        .supervisor {
+            font-size: 15px;
+            color: var(--muted);
+            margin: 5px 0;
+        }
+
+        .profile-photo {
+            width: 120px;
+            height: 120px;
+            flex-shrink: 0;
+            object-fit: cover;
+            object-position: center 30%;
+            border-radius: 6px;
+            border: 3px solid white;
+            box-shadow: 0 3px 12px #19354d20;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 28px;
+            padding: 13px 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav a {
+            color: var(--navy);
+            font-size: 15px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        nav a:hover {
+            color: #7998ae;
+        }
+
+        /* Main content */
+
         main {
-            max-width: 960px;
-            margin: 40px auto;
-            padding: 0 20px;
+            padding: 30px 0 40px;
         }
 
         section {
-            background: white;
-            margin-bottom: 25px;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 3px 15px #102d500c;
-            scroll-margin-top: 20px;
+            margin-bottom: 34px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid var(--border);
+            scroll-margin-top: 24px;
+        }
+
+        section:last-child {
+            border-bottom: none;
         }
 
         h2 {
-            color: #183e68;
-            border-bottom: 2px solid #dce6f1;
-            padding-bottom: 10px;
-            margin-top: 0;
-            font-size: 26px;
+            font-size: 27px;
+            font-weight: 500;
+            color: var(--navy);
+            margin: 0 0 16px;
+            letter-spacing: -0.3px;
+        }
+
+        p {
+            margin: 0 0 15px;
         }
 
         a {
-            color: #245a92;
+            color: var(--blue);
+            text-decoration: none;
+            border-bottom: 1px solid #b4c6d3;
         }
+
+        a:hover {
+            color: var(--navy);
+            border-bottom-color: var(--navy);
+        }
+
+        /* Research interests */
+
+        .research-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            padding: 0;
+            margin: 0;
+        }
+
+        .research-list li {
+            background: #edf1f3;
+            border-left: 3px solid #7194ab;
+            border-radius: 3px;
+            padding: 10px 15px;
+            color: var(--navy);
+            font-size: 15px;
+        }
+
+        /* Publications */
+
+        .research-paper {
+            padding: 16px 20px;
+            margin-bottom: 18px;
+            border-left: 3px solid var(--blue);
+            background: #ffffff;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .paper-title {
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--navy);
+            margin-bottom: 6px;
+        }
+
+        .paper-status {
+            color: var(--muted);
+            font-size: 14px;
+            margin: 0;
+        }
+
+        /* Contact */
+
+        .contact-details {
+            line-height: 1.7;
+        }
+
+        .contact-link {
+            display: inline-block;
+            margin-top: 5px;
+            color: var(--blue);
+        }
+
+        /* Footer */
 
         footer {
-            background: #102d50;
-            color: white;
-            padding: 25px;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
             text-align: center;
-            font-size: 14px;
+            padding: 22px 15px;
+            font-size: 13px;
         }
 
+        /* Accessibility */
+
+        a:focus-visible {
+            outline: 2px solid var(--blue);
+            outline-offset: 4px;
+        }
+
+        /* Mobile design */
+
         @media (max-width: 600px) {
-            header h1 {
-                font-size: 34px;
+
+            header {
+                padding: 28px 0 20px;
             }
 
-            section {
-                padding: 20px;
+            .header-inner {
+                gap: 15px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            .position {
+                font-size: 16px;
+            }
+
+            .affiliation {
+                font-size: 14px;
+            }
+
+            .supervisor {
+                font-size: 13px;
+            }
+
+            .profile-photo {
+                width: 90px;
+                height: 90px;
+            }
+
+            nav {
+                gap: 8px 16px;
             }
 
             nav a {
-                margin: 5px 8px;
+                font-size: 14px;
+            }
+
+            .research-list {
+                grid-template-columns: 1fr;
+            }
+
+            h2 {
+                font-size: 24px;
+            }
+
+            body {
+                font-size: 16px;
             }
         }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+        }
+
     </style>
 </head>
 
 <body>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#talks">Talks</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <div class="container">
 
-   <header>
-        <img src="Brightened passport-style portrait.png" alt="Suman Mondal"
-         class="profile-photo">
-    <h1>Suman Mondal</h1>
-    <p>Doctoral Fellow, Mathematics</p>
-    <p>The Institute of Mathematical Sciences, Chennai</p>
-    <p>Supervisor: Dr. Samya Kumar Ray</p>
-</header>
+        <header>
+            <div class="header-inner">
 
+                <div class="header-details">
 
-    <main>
+                    <h1>Suman Mondal</h1>
 
-        <section id="about">
-            <h2>About Me</h2>
+                    <p class="position">
+                        Doctoral Fellow, Mathematics
+                    </p>
 
-            <p>
-                I am a Ph.D. researcher in mathematics
-                interested in noncommutative harmonic
-                analysis and operator algebras.
-            </p>
+                    <p class="affiliation">
+                        The Institute of Mathematical Sciences,
+                        Chennai
+                    </p>
 
-            <p>
-                My current research focuses on Fourier and
-                Schur multipliers, multilinear transference
-                principles and twisted crossed products.
-            </p>
-        </section>
+                    <p class="supervisor">
+                        Supervisor: Dr. Samya Kumar Ray
+                    </p>
 
-        <section id="research">
-            <h2>Research Interests</h2>
+                </div>
 
-            <ul>
-                <li>Noncommutative harmonic analysis</li>
-                <li>Operator algebras</li>
-                <li>Noncommutative Lp spaces</li>
-                <li>Fourier and Schur multipliers</li>
-                <li>Multilinear transference principles</li>
-                <li>Twisted crossed products</li>
-                <li>Quantum tori</li>
-            </ul>
-        </section>
+                <img
+                    src="Brightened passport-style portrait.png"
+                    alt="Suman Mondal"
+                    class="profile-photo"
+                    width="120"
+                    height="120">
 
-        <section id="publications">
-            <h2>Research and Publications</h2>
+            </div>
+        </header>
 
-            <p>
-                <strong>Current research:</strong>
-                Multilinear Fourier&ndash;Schur transference
-                for twisted crossed products.
-            </p>
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#research">Research</a>
+            <a href="#publications">Publications</a>
+            <a href="#talks">Talks</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-            <p>
-                Publications and preprints will be listed here.
-            </p>
-        </section>
+        <main>
 
-        <section id="talks">
-            <h2>Talks and Conferences</h2>
+            <section id="about">
 
-            <p>
-                Seminar talks, conference presentations
-                and lecture slides will be listed here.
-            </p>
-        </section>
+                <h2>About Me</h2>
 
-        <section id="contact">
-            <h2>Contact</h2>
+                <p>
+                    I am a Ph.D. researcher in mathematics
+                    interested in noncommutative harmonic
+                    analysis and operator algebras.
+                </p>
 
-            <p>
-                The Institute of Mathematical Sciences<br>
-                Chennai, Tamil Nadu, India
-            </p>
+                <p>
+                    My current research focuses on Fourier
+                    and Schur multipliers, multilinear
+                    transference principles and twisted
+                    crossed products.
+                </p>
 
-            <p>
-                <a href="https://github.com/Sumanmnd">
-                    GitHub Profile
-                </a>
-            </p>
-        </section>
+            </section>
 
-    </main>
+            <section id="research">
 
-    <footer>
-        &copy; 2026 Suman Mondal
-    </footer>
+                <h2>Research Interests</h2>
+
+                <ul class="research-list">
+
+                    <li>
+                        Noncommutative harmonic analysis
+                    </li>
+
+                    <li>Operator algebras</li>
+
+                    <li>
+                        Noncommutative
+                        <i>L</i><sub>p</sub> spaces
+                    </li>
+
+                    <li>Fourier and Schur multipliers</li>
+
+                    <li>Multilinear transference principles</li>
+
+                    <li>Twisted crossed products</li>
+
+                    <li>Quantum tori</li>
+
+                </ul>
+
+            </section>
+
+            <section id="publications">
+
+                <h2>Research and Publications</h2>
+
+                <div class="research-paper">
+
+                    <p class="paper-title">
+                        Multilinear Fourier&ndash;Schur
+                        transference for twisted crossed products
+                    </p>
+
+                    <p class="paper-status">
+                        Current research
+                    </p>
+
+                </div>
+
+                <p>
+                    Publications and preprints will be listed here.
+                </p>
+
+            </section>
+
+            <section id="talks">
+
+                <h2>Talks and Conferences</h2>
+
+                <p>
+                    Seminar talks, conference presentations
+                    and lecture slides will be listed here.
+                </p>
+
+            </section>
+
+            <section id="contact">
+
+                <h2>Contact</h2>
+
+                <div class="contact-details">
+
+                    <p>
+                        The Institute of Mathematical Sciences<br>
+                        Chennai, Tamil Nadu, India
+                    </p>
+
+                    <a class="contact-link"
+                       href="https://github.com/Sumanmnd">
+                        GitHub Profile
+                    </a>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            &copy; 2026 Suman Mondal
+        </footer>
+
+    </div>
 
 </body>
 </html>
+
